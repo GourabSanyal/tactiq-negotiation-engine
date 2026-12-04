@@ -1,0 +1,14 @@
+{
+  "name": "negotiation-intelligence-engine",
+  "private": true,
+  "packageManager": "yarn@4.19.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "yarn workspace @nie/web dev",
+    "dev:api": "yarn workspace @nie/shared build && yarn workspace @nie/api dev",
+    "build": "yarn workspaces foreach -A --exclude negotiation-intelligence-engine run build"
+  }
+}
