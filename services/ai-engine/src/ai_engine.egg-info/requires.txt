@@ -1,0 +1,4 @@
+fastapi>=0.115
+uvicorn>=0.32
+langchain>=0.3
+langgraph>=0.2
